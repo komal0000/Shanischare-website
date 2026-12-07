@@ -1,0 +1,64 @@
+{
+  "_erode-400-normal-MBDj1EP9.woff2": {
+    "file": "assets/erode-400-normal-MBDj1EP9.woff2",
+    "src": "_erode-400-normal-MBDj1EP9.woff2"
+  },
+  "_erode-500-normal-DWnwmUdu.woff2": {
+    "file": "assets/erode-500-normal-DWnwmUdu.woff2",
+    "src": "_erode-500-normal-DWnwmUdu.woff2"
+  },
+  "_erode-600-normal-D8UdjUMt.woff2": {
+    "file": "assets/erode-600-normal-D8UdjUMt.woff2",
+    "src": "_erode-600-normal-D8UdjUMt.woff2"
+  },
+  "_fonts-CsFVT4Ag.css": {
+    "file": "assets/fonts-CsFVT4Ag.css",
+    "src": "_fonts-CsFVT4Ag.css"
+  },
+  "_martel-400-normal-BnxEO7Wp.woff": {
+    "file": "assets/martel-400-normal-BnxEO7Wp.woff",
+    "src": "_martel-400-normal-BnxEO7Wp.woff"
+  },
+  "_martel-400-normal-s83TFzt_.woff2": {
+    "file": "assets/martel-400-normal-s83TFzt_.woff2",
+    "src": "_martel-400-normal-s83TFzt_.woff2"
+  },
+  "_martel-600-normal-BvG7hSwM.woff": {
+    "file": "assets/martel-600-normal-BvG7hSwM.woff",
+    "src": "_martel-600-normal-BvG7hSwM.woff"
+  },
+  "_martel-600-normal-ByIwPB3Q.woff2": {
+    "file": "assets/martel-600-normal-ByIwPB3Q.woff2",
+    "src": "_martel-600-normal-ByIwPB3Q.woff2"
+  },
+  "resources/css/admin.css": {
+    "file": "assets/admin-BtohlBqM.css",
+    "name": "admin",
+    "names": [
+      "admin.css"
+    ],
+    "src": "resources/css/admin.css",
+    "isEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-C0hzf9w2.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/admin.js": {
+    "file": "assets/admin-B-acYQ8i.js",
+    "name": "admin",
+    "src": "resources/js/admin.js",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Czf_81mJ.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}

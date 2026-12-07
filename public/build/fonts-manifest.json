@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "style": {
+    "file": "assets/fonts-CsFVT4Ag.css",
+    "familyStyles": {
+      "erode": "@font-face {\n  font-family: \"Erode\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"/build/assets/erode-400-normal-MBDj1EP9.woff2\") format(\"woff2\");\n}\n\n@font-face {\n  font-family: \"Erode\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"/build/assets/erode-500-normal-DWnwmUdu.woff2\") format(\"woff2\");\n}\n\n@font-face {\n  font-family: \"Erode\";\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(\"/build/assets/erode-600-normal-D8UdjUMt.woff2\") format(\"woff2\");\n}\n\n.font-erode {\n  font-family: var(--font-erode);\n}",
+      "martel": "@font-face {\n  font-family: \"Martel\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"/build/assets/martel-400-normal-s83TFzt_.woff2\") format(\"woff2\");\n  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;\n}\n\n@font-face {\n  font-family: \"Martel\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"/build/assets/martel-400-normal-BnxEO7Wp.woff\") format(\"woff\");\n  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;\n}\n\n@font-face {\n  font-family: \"Martel\";\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(\"/build/assets/martel-600-normal-ByIwPB3Q.woff2\") format(\"woff2\");\n  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;\n}\n\n@font-face {\n  font-family: \"Martel\";\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(\"/build/assets/martel-600-normal-BvG7hSwM.woff\") format(\"woff\");\n  unicode-range: U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09;\n}\n\n.font-martel {\n  font-family: var(--font-martel);\n}"
+    },
+    "variables": {
+      "erode": "--font-erode: \"Erode\";",
+      "martel": "--font-martel: \"Martel\";"
+    }
+  },
+  "preloads": [
+    {
+      "alias": "erode",
+      "family": "Erode",
+      "weight": 400,
+      "style": "normal",
+      "file": "assets/erode-400-normal-MBDj1EP9.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "erode",
+      "family": "Erode",
+      "weight": 500,
+      "style": "normal",
+      "file": "assets/erode-500-normal-DWnwmUdu.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "erode",
+      "family": "Erode",
+      "weight": 600,
+      "style": "normal",
+      "file": "assets/erode-600-normal-D8UdjUMt.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    }
+  ],
+  "families": {
+    "erode": {
+      "family": "Erode",
+      "variable": "--font-erode",
+      "variants": {
+        "400:normal": {
+          "files": [
+            {
+              "file": "assets/erode-400-normal-MBDj1EP9.woff2",
+              "format": "woff2"
+            }
+          ]
+        },
+        "500:normal": {
+          "files": [
+            {
+              "file": "assets/erode-500-normal-DWnwmUdu.woff2",
+              "format": "woff2"
+            }
+          ]
+        },
+        "600:normal": {
+          "files": [
+            {
+              "file": "assets/erode-600-normal-D8UdjUMt.woff2",
+              "format": "woff2"
+            }
+          ]
+        }
+      }
+    },
+    "martel": {
+      "family": "Martel",
+      "variable": "--font-martel",
+      "variants": {
+        "400:normal": {
+          "files": [
+            {
+              "file": "assets/martel-400-normal-s83TFzt_.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09"
+            },
+            {
+              "file": "assets/martel-400-normal-BnxEO7Wp.woff",
+              "format": "woff",
+              "unicodeRange": "U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09"
+            }
+          ]
+        },
+        "600:normal": {
+          "files": [
+            {
+              "file": "assets/martel-600-normal-ByIwPB3Q.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09"
+            },
+            {
+              "file": "assets/martel-600-normal-BvG7hSwM.woff",
+              "format": "woff",
+              "unicodeRange": "U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
