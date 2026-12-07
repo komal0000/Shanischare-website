@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../../config/admin.php';
+
+/*
+ Direction "Dressed as something else" (taste-skill seed 1360741572): the campus set as a
+ printed community paper. One face (Erode, Martel for Devanagari), sand paper, one cobalt taken
+ from the campus logo ring. Old token names (forest, gold) are kept so inner pages follow.
+*/
+@theme {
+    --font-sans: 'Erode', 'Martel', Georgia, serif;
+    --font-display: 'Erode', 'Martel', Georgia, serif;
+
+    --color-sand: #e6dbc7;
+    --color-sand-deep: #d8c9ad;
+    --color-slip: #efebe3;
+    --color-ink: #1d2f8c;
+    --color-ink-soft: #3a54a6;
+
+    --color-white: #efebe3; /* old white cards become paper slips */
+    --color-paper: #e6dbc7;
+    --color-forest-950: #0f1c5c;
+    --color-forest-900: #1d2f8c;
+    --color-forest-800: #1d2f8c;
+    --color-forest-700: #2a3f9e;
+    --color-forest-600: #3a54a6;
+    --color-forest-100: #d8c9ad;
+    --color-forest-50: #ddd0b9;
+    --color-gold-500: #d8c9ad;
+    --color-gold-400: #e6dbc7;
+    --color-gold-100: #efebe3;
+
+    --radius-xl: 0;
+    --radius-2xl: 0;
+    --radius-3xl: 0;
+
+    --text-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+    --text-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+    --text-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+    --text-head: clamp(2rem, 1.3rem + 3.2vw, 4rem);
+    --text-display: clamp(3.4rem, 11.4vw, 11rem);
+
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@layer base {
+    html { scroll-behavior: smooth; }
+    body { @apply bg-sand text-ink font-sans text-body antialiased; font-feature-settings: 'lnum'; }
+    h1, h2, h3, .font-display { letter-spacing: -0.025em; }
+    ::selection { @apply bg-ink text-sand; }
+    :focus-visible { @apply outline-2 outline-offset-2 outline-ink; }
+}
+
+@utility wrap { @apply mx-auto w-full max-w-[90rem] px-5 sm:px-8; }
+@utility display { font-size: var(--text-display); line-height: 0.92; font-weight: 500; letter-spacing: -0.035em; }
+@utility btn {
+    @apply inline-flex items-center justify-center gap-2 bg-ink px-6 py-3.5 font-semibold text-sand;
+    transition: transform 140ms var(--ease-out), background-color 180ms ease;
+    &:hover { @apply bg-forest-950; }
+    &:active { transform: scale(0.97); }
+}
+@utility link-ink {
+    text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.2em; text-decoration-thickness: 0.07em;
+    transition: text-decoration-color 180ms ease;
+    &:hover { text-decoration-color: currentColor; }
+}
+
+/* Body text written in the admin editor. */
+.prose-campus { @apply text-body leading-relaxed text-ink; }
+.prose-campus > * + * { @apply mt-4; }
+.prose-campus h2 { @apply mt-10 text-[2rem] leading-tight font-medium; }
+.prose-campus h3 { @apply mt-8 text-lead font-semibold; }
+.prose-campus ul { @apply list-disc space-y-1.5 pl-6; }
+.prose-campus ol { @apply list-decimal space-y-1.5 pl-6; }
+.prose-campus a { @apply font-semibold underline underline-offset-4; }
+.prose-campus blockquote { @apply bg-sand-deep p-5 italic; }
+.prose-campus td, .prose-campus th { @apply border border-ink/20 px-3 py-2; }
+.prose-campus table { @apply w-full text-left text-small; }
+
+/* Masked headline: each authored line rises from behind its own baseline. */
+.lines .line { display: block; overflow: hidden; padding-bottom: 0.1em; margin-bottom: -0.1em; }
+.lines [data-line] { display: block; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .js .lines [data-line] { transform: translateY(105%); animation: line-up 900ms var(--ease-expo) forwards; animation-delay: calc(var(--i) * 110ms + 150ms); }
+    .js [data-load] { opacity: 0; transform: translateY(12px); animation: rise 500ms var(--ease-out) forwards; animation-delay: var(--d, 420ms); }
+    .js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 700ms var(--ease-out), transform 900ms var(--ease-out); transition-delay: calc(var(--i, 0) * 80ms); }
+    .js [data-reveal].is-in { opacity: 1; transform: none; }
+    .drift { animation: drift 24s var(--ease-in-out) infinite alternate; }
+}
+@keyframes line-up { to { transform: none; } }
+@keyframes rise { to { opacity: 1; transform: none; } }
+@keyframes drift { from { transform: scale(1.02); } to { transform: scale(1.1) translateY(-2%); } }

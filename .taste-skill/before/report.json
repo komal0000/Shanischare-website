@@ -1,0 +1,3394 @@
+{
+ "url": "http://localhost:8002/",
+ "at": "2026-12-05T10:09:49.887Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 1,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4319,
+     "screens": 4.8,
+     "words": 802,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 44,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Study close to home. Grow far beyond it.",
+     "words": 8,
+     "chars": 40,
+     "lines": 2,
+     "size": 60,
+     "vw": 4.2,
+     "font": "Fraunces",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.08,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.47,
+     "top": 401,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Study close to home. Grow far beyond it.",
+     "words": 8,
+     "lines": 2,
+     "size": 60,
+     "font": "Fraunces"
+    },
+    "headings": [
+     {
+      "text": "Study close to home. Grow far beyond it.",
+      "words": 8,
+      "chars": 40,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 401,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "2064",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 807,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 807,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2,000+",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 807,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 807,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Built by the community, for the community.",
+      "words": 7,
+      "chars": 42,
+      "lines": 2,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1024,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Programs we offer",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 1579,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BBS",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 112,
+      "vw": 7.8,
+      "font": "Fraunces",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 1636,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "B.Ed.",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 112,
+      "vw": 7.8,
+      "font": "Fraunces",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 1636,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Bachelor of Business Studies (BBS)",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 1732,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bachelor of Education (B.Ed.)",
+      "words": 4,
+      "chars": 29,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1732,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Why students choose us",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 2199,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "News & events",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.17,
+      "top": 2915,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Start your degree at Shanischare.",
+      "words": 5,
+      "chars": 33,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 3602,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 4,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Mukta",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Fraunces",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36,
+      48,
+      60,
+      112
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Mukta",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 15.8
+     },
+     "measureChars": 65,
+     "max": {
+      "size": 112,
+      "vw": 7.8,
+      "font": "Fraunces",
+      "text": "BBS"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.019,
+     "microSamples": [
+      "About the campus",
+      "Message from the Campus Chief",
+      "Academics",
+      "Campus life",
+      "What is happening",
+      "Important notice"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "About the campus",
+      "above": "Built by the community, for the communit",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 996
+     },
+     {
+      "text": "Academics",
+      "above": "Programs we offer",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1551
+     },
+     {
+      "text": "All programs",
+      "above": "B.Ed.",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 1595
+     },
+     {
+      "text": "Faculty of Management, TU",
+      "above": "Bachelor of Business Studies (BBS)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1700
+     },
+     {
+      "text": "Faculty of Education, TU",
+      "above": "Bachelor of Education (B.Ed.)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1700
+     },
+     {
+      "text": "Campus life",
+      "above": "Why students choose us",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2171
+     },
+     {
+      "text": "What is happening",
+      "above": "News & events",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2887
+     }
+    ],
+    "numbered": [
+     {
+      "text": "09",
+      "size": 24,
+      "top": 574
+     },
+     {
+      "text": "02",
+      "size": 24,
+      "top": 3081
+     }
+    ],
+    "color": {
+     "bodyBg": "#faf8f3",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.41,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#113526",
+       "top": 167,
+       "hsl": {
+        "h": 155,
+        "s": 0.51,
+        "l": 0.14
+       }
+      },
+      {
+       "color": "#164532",
+       "top": 215,
+       "hsl": {
+        "h": 156,
+        "s": 0.52,
+        "l": 0.18
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 1471,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f1f7f3",
+       "top": 2807,
+       "hsl": {
+        "h": 140,
+        "s": 0.27,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b261b",
+       "top": 3854,
+       "hsl": {
+        "h": 156,
+        "s": 0.55,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#181f1c",
+       "share": 0.24
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      },
+      {
+       "color": "#18201c",
+       "share": 0.2
+      },
+      {
+       "color": "#113526",
+       "share": 0.11
+      },
+      {
+       "color": "#18201b",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#d9a530",
+      "hsl": {
+       "h": 42,
+       "s": 0.69,
+       "l": 0.52
+      },
+      "fg": "#0b261b"
+     },
+     "lowContrast": [
+      {
+       "text": "About the campus",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "(BBS)",
+       "ratio": 2.1,
+       "need": 3,
+       "size": 30,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "(B.Ed.)",
+       "ratio": 2.1,
+       "need": 3,
+       "size": 30,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "Campus life",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "What is happening",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#f1f7f3"
+      },
+      {
+       "text": "Academics",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 11,
+     "inHero": 6,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Home",
+      "Apply now",
+      "Latest",
+      "Explore programs",
+      "Forms, results & downloads"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 15,
+     "shadowOverlay": 3,
+     "shadowSamples": [
+      "div.relative.min-h-[26rem] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "p.inline-flex.w-fit → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "aside.flex.flex-col → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 0,
+     "scrims": 3,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header.sticky.top-0 1440px",
+      "div.border-b.border-forest-900/10 1440px",
+      "a.group.flex 352px",
+      "a.group.flex 352px",
+      "a.group.flex 352px"
+     ],
+     "outlinedBoxes": 10,
+     "dashed": 0,
+     "blurred": 3,
+     "roundedBoxes": 18,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 775
+      },
+      {
+       "count": 6,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 2279
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.33
+     }
+    ],
+    "nav": {
+     "links": 8,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "mukta",
+     "fraunces"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4319,
+    "margins": {
+     "left": 104,
+     "right": 124
+    },
+    "sections": [
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 167,
+      "height": 608,
+      "words": 88,
+      "media": 1,
+      "middle": 62,
+      "heading": {
+       "text": "Study close to home. Grow far beyond it.",
+       "size": 60,
+       "tag": "h1"
+      },
+      "left": 104,
+      "right": 136,
+      "textLeft": 144,
+      "textRight": 136,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.border-b.border-forest-900/10",
+      "tag": "section",
+      "top": 775,
+      "height": 141,
+      "words": 12,
+      "media": 0,
+      "middle": 197,
+      "heading": {
+       "text": "2064",
+       "size": 48,
+       "tag": "dd"
+      },
+      "left": 180,
+      "right": 194,
+      "textLeft": 180,
+      "textRight": 194,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.grid",
+      "tag": "section",
+      "top": 916,
+      "height": 556,
+      "words": 160,
+      "media": 0,
+      "middle": 110,
+      "heading": {
+       "text": "Built by the community, for the community.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 136,
+      "textLeft": 104,
+      "textRight": 142,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.bg-white.py-20",
+      "tag": "section",
+      "top": 1471,
+      "height": 620,
+      "words": 95,
+      "media": 0,
+      "middle": 58,
+      "heading": {
+       "text": "BBS",
+       "size": 112,
+       "tag": "span"
+      },
+      "left": 104,
+      "right": 97,
+      "textLeft": 104,
+      "textRight": 97,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.max-w-7xl",
+      "tag": "section",
+      "top": 2091,
+      "height": 716,
+      "words": 90,
+      "media": 0,
+      "middle": 106,
+      "heading": {
+       "text": "Why students choose us",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 147,
+      "textLeft": 104,
+      "textRight": 147,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.bg-forest-50.py-20",
+      "tag": "section",
+      "top": 2807,
+      "height": 730,
+      "words": 105,
+      "media": 0,
+      "middle": 90,
+      "heading": {
+       "text": "News & events",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 104,
+      "right": 128,
+      "textLeft": 104,
+      "textRight": 128,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.max-w-7xl",
+      "tag": "section",
+      "top": 3538,
+      "height": 236,
+      "words": 30,
+      "media": 0,
+      "middle": 141,
+      "heading": {
+       "text": "Start your degree at Shanischare.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 160,
+      "right": 188,
+      "textLeft": 160,
+      "textRight": 188,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.mt-20.bg-forest-950",
+      "tag": "footer",
+      "top": 3854,
+      "height": 465,
+      "words": 86,
+      "media": 0,
+      "middle": 128,
+      "heading": null,
+      "left": 104,
+      "right": 104,
+      "textLeft": 104,
+      "textRight": 104,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Study close to home. Grow far beyond it.",
+      "size": 60,
+      "top": 401,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 129,
+      "n": 6
+     },
+     {
+      "x": 548,
+      "n": 6
+     },
+     {
+      "x": 104,
+      "n": 5
+     },
+     {
+      "x": 144,
+      "n": 4
+     },
+     {
+      "x": 965,
+      "n": 4
+     },
+     {
+      "x": 160,
+      "n": 2
+     },
+     {
+      "x": 773,
+      "n": 2
+     },
+     {
+      "x": 559,
+      "n": 1
+     },
+     {
+      "x": 784,
+      "n": 1
+     },
+     {
+      "x": 1012,
+      "n": 1
+     },
+     {
+      "x": 1095,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 33,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.07,
+    "voidBox": {
+     "x": 1320,
+     "y": 180,
+     "w": 120,
+     "h": 720
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    1,
+    0.73,
+    0.73,
+    0.79,
+    1,
+    0.92,
+    0.86
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 1,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 6269,
+     "screens": 6.1,
+     "words": 748,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 44,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Study close to home. Grow far beyond it.",
+     "words": 8,
+     "chars": 40,
+     "lines": 2,
+     "size": 60,
+     "vw": 7.8,
+     "font": "Fraunces",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.08,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.83,
+     "top": 420,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Study close to home. Grow far beyond it.",
+     "words": 8,
+     "lines": 2,
+     "size": 60,
+     "font": "Fraunces"
+    },
+    "headings": [
+     {
+      "text": "Study close to home. Grow far beyond it.",
+      "words": 8,
+      "chars": 40,
+      "lines": 2,
+      "size": 60,
+      "vw": 7.8,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 420,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "2064",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 1316,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 1316,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2,000+",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 1316,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 1316,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Built by the community, for the community.",
+      "words": 7,
+      "chars": 42,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1533,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Programs we offer",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 2434,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BBS",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 112,
+      "vw": 14.6,
+      "font": "Fraunces",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2491,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "B.Ed.",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 112,
+      "vw": 14.6,
+      "font": "Fraunces",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 2491,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Bachelor of Business Studies (BBS)",
+      "words": 5,
+      "chars": 34,
+      "lines": 3,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 2587,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bachelor of Education (B.Ed.)",
+      "words": 4,
+      "chars": 29,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 2587,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Why students choose us",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 3214,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "News & events",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 4190,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Start your degree at Shanischare.",
+      "words": 5,
+      "chars": 33,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5228,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 14,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 4,
+     "centered": 4,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Mukta",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Fraunces",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36,
+      48,
+      60,
+      112
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Mukta",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 15.8
+     },
+     "measureChars": 80,
+     "max": {
+      "size": 112,
+      "vw": 14.6,
+      "font": "Fraunces",
+      "text": "BBS"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 8,
+     "microLabelShare": 0.021,
+     "microSamples": [
+      "About",
+      "Academics",
+      "Updates",
+      "About the campus",
+      "Message from the Campus Chief",
+      "Academics"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "About the campus",
+      "above": "Built by the community, for the communit",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1505
+     },
+     {
+      "text": "Academics",
+      "above": "Programs we offer",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2406
+     },
+     {
+      "text": "Academics",
+      "above": "BBS",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2406
+     },
+     {
+      "text": "All programs",
+      "above": "B.Ed.",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 2450
+     },
+     {
+      "text": "Faculty of Management, TU",
+      "above": "Bachelor of Business Studies (BBS)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2555
+     },
+     {
+      "text": "Faculty of Education, TU",
+      "above": "Bachelor of Education (B.Ed.)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2555
+     },
+     {
+      "text": "Campus life",
+      "above": "Why students choose us",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3186
+     },
+     {
+      "text": "What is happening",
+      "above": "News & events",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 4162
+     }
+    ],
+    "numbered": [
+     {
+      "text": "09",
+      "size": 24,
+      "top": 1107
+     },
+     {
+      "text": "02",
+      "size": 24,
+      "top": 4813
+     }
+    ],
+    "color": {
+     "bodyBg": "#faf8f3",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.41,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#113526",
+       "top": 202,
+       "hsl": {
+        "h": 155,
+        "s": 0.51,
+        "l": 0.14
+       }
+      },
+      {
+       "color": "#164532",
+       "top": 234,
+       "hsl": {
+        "h": 156,
+        "s": 0.52,
+        "l": 0.18
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 770,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f1f7f3",
+       "top": 4082,
+       "hsl": {
+        "h": 140,
+        "s": 0.27,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b261b",
+       "top": 5564,
+       "hsl": {
+        "h": 156,
+        "s": 0.55,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#18201c",
+       "share": 0.26
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.21
+      },
+      {
+       "color": "#181f1c",
+       "share": 0.21
+      },
+      {
+       "color": "#113526",
+       "share": 0.1
+      },
+      {
+       "color": "#18201b",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#164532",
+      "hsl": {
+       "h": 156,
+       "s": 0.52,
+       "l": 0.18
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "About the campus",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "(BBS)",
+       "ratio": 2.1,
+       "need": 3,
+       "size": 30,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "(B.Ed.)",
+       "ratio": 2.1,
+       "need": 3,
+       "size": 30,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "Campus life",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "What is happening",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#f1f7f3"
+      },
+      {
+       "text": "Academics",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Latest",
+      "Explore programs"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 14,
+     "shadowOverlay": 2,
+     "shadowSamples": [
+      "div.relative.min-h-[26rem] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "p.inline-flex.w-fit → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "aside.flex.flex-col → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 0,
+     "scrims": 3,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header.sticky.top-0 768px",
+      "div.border-b.border-forest-900/10 768px",
+      "a.group.flex 688px",
+      "a.group.flex 688px",
+      "a.group.flex 688px"
+     ],
+     "outlinedBoxes": 10,
+     "dashed": 0,
+     "blurred": 3,
+     "roundedBoxes": 17,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1284
+      },
+      {
+       "count": 6,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 3294
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.47
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "mukta",
+     "fraunces"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 6269,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 202,
+      "height": 1083,
+      "words": 88,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Study close to home. Grow far beyond it.",
+       "size": 60,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 62,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.border-b.border-forest-900/10",
+      "tag": "section",
+      "top": 1284,
+      "height": 141,
+      "words": 12,
+      "media": 0,
+      "middle": 69,
+      "heading": {
+       "text": "2064",
+       "size": 48,
+       "tag": "dd"
+      },
+      "left": 36,
+      "right": 50,
+      "textLeft": 36,
+      "textRight": 50,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.grid",
+      "tag": "section",
+      "top": 1425,
+      "height": 901,
+      "words": 160,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Built by the community, for the community.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 33,
+      "textLeft": 24,
+      "textRight": 33,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.bg-white.py-20",
+      "tag": "section",
+      "top": 2326,
+      "height": 780,
+      "words": 95,
+      "media": 0,
+      "middle": 58,
+      "heading": {
+       "text": "BBS",
+       "size": 112,
+       "tag": "span"
+      },
+      "left": 24,
+      "right": 17,
+      "textLeft": 24,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.max-w-7xl",
+      "tag": "section",
+      "top": 3106,
+      "height": 976,
+      "words": 90,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Why students choose us",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 58,
+      "textLeft": 24,
+      "textRight": 58,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.bg-forest-50.py-20",
+      "tag": "section",
+      "top": 4082,
+      "height": 1082,
+      "words": 105,
+      "media": 0,
+      "middle": 2,
+      "heading": {
+       "text": "News & events",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 48,
+      "textLeft": 24,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.max-w-7xl",
+      "tag": "section",
+      "top": 5164,
+      "height": 320,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Start your degree at Shanischare.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 80,
+      "right": 122,
+      "textLeft": 80,
+      "textRight": 122,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.mt-20.bg-forest-950",
+      "tag": "footer",
+      "top": 5564,
+      "height": 705,
+      "words": 86,
+      "media": 0,
+      "middle": 48,
+      "heading": null,
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Study close to home. Grow far beyond it.",
+      "size": 60,
+      "top": 420,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 48,
+      "n": 9
+     },
+     {
+      "x": 421,
+      "n": 8
+     },
+     {
+      "x": 24,
+      "n": 5
+     },
+     {
+      "x": 64,
+      "n": 5
+     },
+     {
+      "x": 80,
+      "n": 3
+     },
+     {
+      "x": 437,
+      "n": 2
+     },
+     {
+      "x": 589,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 33,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    1,
+    0.91,
+    0.8,
+    0.74,
+    0.62,
+    0.95,
+    0.85,
+    1,
+    0.85,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 1,
+    "css": 1,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8730,
+     "screens": 10.3,
+     "words": 738,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 44,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Study close to home. Grow far beyond it.",
+     "words": 8,
+     "chars": 40,
+     "lines": 3,
+     "size": 36,
+     "vw": 9.2,
+     "font": "Fraunces",
+     "weight": 600,
+     "tracking": -0.01,
+     "leading": 1.08,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.79,
+     "top": 278,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Study close to home. Grow far beyond it.",
+     "words": 8,
+     "lines": 3,
+     "size": 36,
+     "font": "Fraunces"
+    },
+    "headings": [
+     {
+      "text": "Study close to home. Grow far beyond it.",
+      "words": 8,
+      "chars": 40,
+      "lines": 3,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 278,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "17",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.06,
+      "top": 801,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "14",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.07,
+      "top": 893,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "10",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.07,
+      "top": 985,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "09",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 1074,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "2064",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 1283,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 1283,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "2,000+",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 1416,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 1416,
+      "tag": "dd",
+      "kind": "statement"
+     },
+     {
+      "text": "Built by the community, for the community.",
+      "words": 7,
+      "chars": 42,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1625,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Programs we offer",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.68,
+      "top": 2735,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BBS",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 112,
+      "vw": 28.7,
+      "font": "Fraunces",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.6,
+      "top": 2828,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Bachelor of Business Studies (BBS)",
+      "words": 5,
+      "chars": 34,
+      "lines": 3,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 2916,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "B.Ed.",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 112,
+      "vw": 28.7,
+      "font": "Fraunces",
+      "weight": 700,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.75,
+      "top": 3348,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Bachelor of Education (B.Ed.)",
+      "words": 4,
+      "chars": 29,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 3436,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Why students choose us",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 3957,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "News & events",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 5605,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "02",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 6694,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "10",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.07,
+      "top": 6784,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "20",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 6884,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Start your degree at Shanischare.",
+      "words": 5,
+      "chars": 33,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Fraunces",
+      "weight": 600,
+      "tracking": -0.01,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 7101,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 21,
+     "maxLines": 3,
+     "over2Lines": 2,
+     "statements": 4,
+     "centered": 4,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Mukta",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Fraunces",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      14,
+      15,
+      16,
+      18,
+      20,
+      24,
+      30,
+      36,
+      112
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Mukta",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 15.8
+     },
+     "measureChars": 40,
+     "max": {
+      "size": 112,
+      "vw": 28.7,
+      "font": "Fraunces",
+      "text": "BBS"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 8,
+     "microLabelShare": 0.021,
+     "microSamples": [
+      "About",
+      "Academics",
+      "Updates",
+      "About the campus",
+      "Message from the Campus Chief",
+      "Academics"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "About the campus",
+      "above": "Built by the community, for the communit",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1597
+     },
+     {
+      "text": "Academics",
+      "above": "Programs we offer",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2707
+     },
+     {
+      "text": "Academics",
+      "above": "BBS",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2707
+     },
+     {
+      "text": "Faculty of Management, TU",
+      "above": "Bachelor of Business Studies (BBS)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2884
+     },
+     {
+      "text": "See subjects and eligibility",
+      "above": "B.Ed.",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 3290
+     },
+     {
+      "text": "Faculty of Education, TU",
+      "above": "Bachelor of Education (B.Ed.)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3404
+     },
+     {
+      "text": "Campus life",
+      "above": "Why students choose us",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3929
+     },
+     {
+      "text": "What is happening",
+      "above": "News & events",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 5577
+     }
+    ],
+    "numbered": [
+     {
+      "text": "09",
+      "size": 24,
+      "top": 1074
+     },
+     {
+      "text": "02",
+      "size": 24,
+      "top": 6694
+     }
+    ],
+    "color": {
+     "bodyBg": "#faf8f3",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.41,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#113526",
+       "top": 150,
+       "hsl": {
+        "h": 155,
+        "s": 0.51,
+        "l": 0.14
+       }
+      },
+      {
+       "color": "#164532",
+       "top": 182,
+       "hsl": {
+        "h": 156,
+        "s": 0.52,
+        "l": 0.18
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 715,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#f1f7f3",
+       "top": 2200,
+       "hsl": {
+        "h": 140,
+        "s": 0.27,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#faf8f3",
+       "top": 2851,
+       "hsl": {
+        "h": 43,
+        "s": 0.41,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#d9a530",
+       "top": 7053,
+       "hsl": {
+        "h": 42,
+        "s": 0.69,
+        "l": 0.52
+       }
+      },
+      {
+       "color": "#e8bd55",
+       "top": 7269,
+       "hsl": {
+        "h": 42,
+        "s": 0.76,
+        "l": 0.62
+       }
+      },
+      {
+       "color": "#0b261b",
+       "top": 7573,
+       "hsl": {
+        "h": 156,
+        "s": 0.55,
+        "l": 0.1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#18201c",
+       "share": 0.26
+      },
+      {
+       "color": "#181f1c",
+       "share": 0.21
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.2
+      },
+      {
+       "color": "#113526",
+       "share": 0.11
+      },
+      {
+       "color": "#18201b",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#164532",
+      "hsl": {
+       "h": 156,
+       "s": 0.52,
+       "l": 0.18
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "About the campus",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "(BBS)",
+       "ratio": 2.1,
+       "need": 3,
+       "size": 30,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "(B.Ed.)",
+       "ratio": 2.1,
+       "need": 3,
+       "size": 30,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "Campus life",
+       "ratio": 2.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#faf8f3"
+      },
+      {
+       "text": "Academics",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#d9a530",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Latest",
+      "Explore programs"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 14,
+     "shadowOverlay": 2,
+     "shadowSamples": [
+      "div.relative.min-h-[26rem] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "p.inline-flex.w-fit → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+      "aside.flex.flex-col → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0"
+     ],
+     "gradients": 0,
+     "scrims": 3,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header.sticky.top-0 390px",
+      "div.border-b.border-forest-900/10 390px",
+      "a.group.flex 326px",
+      "a.group.flex 326px",
+      "a.group.flex 326px"
+     ],
+     "outlinedBoxes": 10,
+     "dashed": 0,
+     "blurred": 3,
+     "roundedBoxes": 17,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1251
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.55
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "mukta",
+     "fraunces"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8730,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 150,
+      "height": 1100,
+      "words": 88,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Study close to home. Grow far beyond it.",
+       "size": 36,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 40,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.border-b.border-forest-900/10",
+      "tag": "section",
+      "top": 1251,
+      "height": 266,
+      "words": 12,
+      "media": 0,
+      "middle": 68,
+      "heading": {
+       "text": "2064",
+       "size": 36,
+       "tag": "dd"
+      },
+      "left": 33,
+      "right": 34,
+      "textLeft": 33,
+      "textRight": 34,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.grid",
+      "tag": "section",
+      "top": 1517,
+      "height": 1110,
+      "words": 160,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Built by the community, for the community.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 27,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.bg-white.py-20",
+      "tag": "section",
+      "top": 2627,
+      "height": 1222,
+      "words": 95,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "BBS",
+       "size": 112,
+       "tag": "span"
+      },
+      "left": 16,
+      "right": 9,
+      "textLeft": 16,
+      "textRight": 9,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.max-w-7xl",
+      "tag": "section",
+      "top": 3849,
+      "height": 1648,
+      "words": 90,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Why students choose us",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 33,
+      "textLeft": 16,
+      "textRight": 33,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.bg-forest-50.py-20",
+      "tag": "section",
+      "top": 5497,
+      "height": 1557,
+      "words": 105,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "News & events",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 40,
+      "textLeft": 16,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.mx-auto.max-w-7xl",
+      "tag": "section",
+      "top": 7053,
+      "height": 440,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Start your degree at Shanischare.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 61,
+      "textLeft": 48,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.mt-20.bg-forest-950",
+      "tag": "footer",
+      "top": 7573,
+      "height": 1157,
+      "words": 86,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 27,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Study close to home. Grow far beyond it.",
+      "size": 36,
+      "top": 278,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 26
+     },
+     {
+      "x": 16,
+      "n": 5
+     },
+     {
+      "x": 76,
+      "n": 1
+     },
+     {
+      "x": 201,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 33,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "7 eyebrow/kicker label(s) above headings: \"About the campus\" above \"Built by the community, for the communit\"; \"Academics\" above \"Programs we offer\"; \"All programs\" above \"B.Ed.\"; \"Faculty of Management, TU\" above \"Bachelor of Business Studies (BBS)\"; \"Faculty of Education, TU\" above \"Bachelor of Education (B.Ed.)\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"09\", \"02\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "6 tiny uppercase letter-spaced labels (e.g. \"About the campus\", \"Message from the Campus Chief\", \"Academics\", \"Campus life\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "15 box-shadow(s) on elements at rest: div.relative.min-h-[26rem] → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | p.inline-flex.w-fit → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0 | a.inline-flex.items-center → rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "7 thin rule(s)/divider line(s): header.sticky.top-0 1440px | div.border-b.border-forest-900/10 1440px | a.group.flex 352px | a.group.flex 352px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "10 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "3 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-cards",
+   "width": 1440,
+   "message": "1 row(s) of identical cards each topped with a small icon (6 cards).",
+   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #faf8f3).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"About the campus\" 2.1:1 (#d9a530 on #faf8f3); \"(BBS)\" 2.1:1 (#d9a530 on #faf8f3); \"(B.Ed.)\" 2.1:1 (#d9a530 on #faf8f3); \"Campus life\" 2.1:1 (#d9a530 on #faf8f3)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (11, 12, 14, 15, 16, 18, 20, 24, 30, 36, 48, 60, 112).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 104px on the left, 124px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 11 different lines (129px, 548px, 104px, 144px, 965px, 160px, 773px); the three most used hold only 52% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them."
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"Study close to home. Grow far beyond it.\" (screen 1, 100% hidden); \"Built by the community, for the community.\" (screen 2, 100% hidden); \"Programs we offer\" (screen 2, 100% hidden); \"BBS\" (screen 2, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 1 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"Bachelor of Business Studies (BBS)\" → 3 lines (5 words, 30px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 768,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"Study close to home. Grow far beyond it.\" → 3 lines (8 words, 36px); \"Bachelor of Business Studies (BBS)\" → 3 lines (5 words, 30px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "reduced-hidden",
+   "width": 1440,
+   "message": "With reduced motion requested, 12 text block(s) on the first screen stay invisible: \"Introduction\", \"History\", \"Mission and Vision\", \"Infrastructure\"",
+   "fix": "Put every hidden starting state inside @media (prefers-reduced-motion: no-preference); the reduced page is the finished page (references/motion.md §8)."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\desktop-page-01.jpg",
+    "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\tablet-page-01.jpg",
+    "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\mobile-page-01.jpg",
+    "C:\\Users\\ACER\\Projects\\Shanischare website\\.taste-skill\\before\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
