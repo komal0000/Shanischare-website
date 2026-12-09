@@ -51,7 +51,7 @@
                 <ul class="mt-6 space-y-4">
                     <li class="flex gap-3"><x-icon name="pin" class="mt-1 size-5 shrink-0 text-gold-400"/>{{ setting('address') }}</li>
                     @foreach (array_filter([setting('phone'), ...explode(',', (string) setting('phone_2'))]) as $phone)
-                        <li><a href="tel:{{ preg_replace('/[^0-9+]/', '', $phone) }}" class="flex gap-3 hover:text-gold-400"><x-icon name="phone" class="mt-0.5 size-5 shrink-0 text-gold-400"/>{{ trim($phone) }}</a></li>
+                        <li><a href="tel:{{ preg_replace('/[^0-9+]/', '', $phone) }}" class="flex gap-3 py-2 hover:text-gold-400"><x-icon name="phone" class="mt-0.5 size-5 shrink-0 text-gold-400"/>{{ trim($phone) }}</a></li>
                     @endforeach
                     @if (setting('email'))<li><a href="mailto:{{ setting('email') }}" class="flex gap-3 break-all hover:text-gold-400"><x-icon name="mail" class="mt-0.5 size-5 shrink-0 text-gold-400"/>{{ setting('email') }}</a></li>@endif
                     @if (setting('office_hours'))<li class="flex gap-3"><x-icon name="clock" class="mt-0.5 size-5 shrink-0 text-gold-400"/>{{ setting('office_hours') }}</li>@endif

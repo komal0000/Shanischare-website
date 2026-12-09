@@ -39,7 +39,7 @@
                     <p class="text-small" data-caption aria-live="polite">{{ $captions[0] ?? '' }}</p>
                     <div class="flex gap-2">
                         @foreach ($slides as $i => $slide)
-                            <button type="button" data-dot="{{ $i }}" aria-label="Show photo {{ $i + 1 }}" class="h-1.5 w-10 bg-sand/40 transition-colors aria-[current=true]:bg-sand"></button>
+                            <button type="button" data-dot="{{ $i }}" aria-label="Show photo {{ $i + 1 }}" class="h-7 w-10 bg-sand/40 bg-clip-content py-3 transition-colors aria-[current=true]:bg-sand"></button>
                         @endforeach
                     </div>
                 </div>
@@ -52,7 +52,7 @@
         <div class="wrap">
             <div class="flex flex-wrap items-baseline justify-between gap-4" data-reveal>
                 <h2 id="notices-title" class="text-head leading-none font-medium">Notice board</h2>
-                <a href="{{ route('notices.index') }}" class="link-ink text-lead font-semibold">Every notice, newest first</a>
+                <a href="{{ route('notices.index') }}" class="link-ink inline-block py-1.5 text-lead font-semibold">Every notice, newest first</a>
             </div>
             <ol class="mt-10">
                 @foreach ($notices as $notice)
@@ -121,7 +121,7 @@
     <section class="wrap py-20 sm:py-28" aria-labelledby="programs-title">
         <div class="flex flex-wrap items-baseline justify-between gap-4" data-reveal>
             <h2 id="programs-title" class="text-head leading-none font-medium">Two degrees, taught at home</h2>
-            <a href="{{ route('programs.index') }}" class="link-ink text-lead font-semibold">Subjects, eligibility and fees</a>
+            <a href="{{ route('programs.index') }}" class="link-ink inline-block py-1.5 text-lead font-semibold">Subjects, eligibility and fees</a>
         </div>
         <div class="mt-12 grid gap-6 lg:grid-cols-2">
             @foreach ($programs as $program)
@@ -164,7 +164,7 @@
                             </div>
                             <div @class(['col-span-2', 'sm:col-span-1 sm:col-start-2' => $person->photo])>
                                 <p>{{ $excerpt($person->message, 60) }}</p>
-                                <a href="{{ route('message', $person) }}" class="link-ink mt-5 inline-block font-semibold">Read the full message</a>
+                                <a href="{{ route('message', $person) }}" class="link-ink mt-5 inline-block py-2 font-semibold">Read the full message</a>
                             </div>
                         </article>
                     @endforeach
@@ -180,7 +180,7 @@
                 <div data-reveal>
                     <h2 id="people-title" class="text-head leading-none font-medium">Who teaches you</h2>
                     <p class="mt-6">{{ $chief ? $chief->name.', '.$chief->designation.', leads' : 'The campus has' }} {{ $teachers }} teachers and {{ $staff }} staff.</p>
-                    <a href="{{ route('team') }}" class="link-ink mt-5 inline-block font-semibold">Every name and role</a>
+                    <a href="{{ route('team') }}" class="link-ink mt-5 inline-block py-2 font-semibold">Every name and role</a>
                 </div>
                 <ul class="grid grid-cols-4 sm:grid-cols-6 xl:grid-cols-8">
                     @foreach ($faces as $face)
@@ -201,7 +201,7 @@
                 <div class="bg-sand p-6 pb-20" data-reveal>
                     <h2 id="life-title" class="text-head leading-none font-medium">Campus life</h2>
                     <p class="mt-4 max-w-xs">Trainings, tours and service days, told by the people who were there.</p>
-                    <a href="{{ route('gallery') }}" class="link-ink mt-4 inline-block font-semibold">Open the photo gallery</a>
+                    <a href="{{ route('gallery') }}" class="link-ink mt-4 inline-block py-2 font-semibold">Open the photo gallery</a>
                 </div>
             </div>
             <div>
@@ -221,7 +221,7 @@
     <section id="apply" class="wrap scroll-mt-24 py-24 sm:py-32" aria-labelledby="apply-title">
         <form method="POST" action="{{ route('contact.send') }}" class="relative mx-auto grid max-w-6xl bg-ink text-sand lg:grid-cols-[46%_1fr]" data-discounts='@json($discounts)'>
             @csrf
-            <div class="flex flex-col justify-between gap-10 p-8 sm:p-12">
+            <div class="flex min-w-0 flex-col justify-between gap-10 p-5 sm:p-12">
                 <div>
                     <h2 id="apply-title" class="text-head leading-none font-medium">Admission inquiry</h2>
                     <p class="mt-5">{{ setting('admission_text') }}</p>
@@ -232,21 +232,21 @@
                     <p class="mt-1 text-small">@foreach ($discounts as $d)GPA {{ $d[0] }} to {{ $d[1] ?? '' }}: Rs {{ number_format((int) ($d[2] ?? 0)) }} off. @endforeach</p>
                 </div>
             </div>
-            <div class="grid content-center gap-2.5 border-t-2 border-sand/20 p-8 sm:p-12 lg:border-t-0 lg:border-l-2">
+            <div class="grid min-w-0 content-center gap-2.5 border-t-2 border-sand/20 p-5 sm:p-12 lg:border-t-0 lg:border-l-2">
                 @if (session('ok'))
                     <p class="bg-sand p-4 font-semibold text-ink" role="status">{{ session('ok') }}</p>
                 @endif
                 <div class="hidden" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
                 <label class="sr-only" for="c-name">Full name</label>
-                <input id="c-name" name="name" required maxlength="120" autocomplete="name" placeholder="Full name" value="{{ old('name') }}" class="h-13 bg-ink-soft px-4 text-sand placeholder:text-sand/75 focus:bg-forest-700 focus:outline-none">
+                <input id="c-name" name="name" required maxlength="120" autocomplete="name" placeholder="Full name" value="{{ old('name') }}" class="h-13 w-full min-w-0 bg-ink-soft px-4 text-sand placeholder:text-sand/75 focus:bg-forest-700 focus:outline-none">
                 <label class="sr-only" for="c-phone">Phone</label>
-                <input id="c-phone" name="phone" type="tel" required maxlength="20" autocomplete="tel" placeholder="Phone, for example 98XXXXXXXX" value="{{ old('phone') }}" class="h-13 bg-ink-soft px-4 text-sand placeholder:text-sand/75 focus:bg-forest-700 focus:outline-none">
+                <input id="c-phone" name="phone" type="tel" required maxlength="20" autocomplete="tel" placeholder="Phone, for example 98XXXXXXXX" value="{{ old('phone') }}" class="h-13 w-full min-w-0 bg-ink-soft px-4 text-sand placeholder:text-sand/75 focus:bg-forest-700 focus:outline-none">
                 <label class="sr-only" for="c-program">Program</label>
-                <select id="c-program" name="program" class="h-13 bg-ink-soft px-4 text-sand focus:bg-forest-700 focus:outline-none">
+                <select id="c-program" name="program" class="h-13 w-full min-w-0 bg-ink-soft px-4 text-sand focus:bg-forest-700 focus:outline-none">
                     @foreach ($programs as $p)<option value="{{ $p->short_name }}">{{ $p->name }} ({{ $p->short_name }})</option>@endforeach
                 </select>
                 <label class="sr-only" for="c-gpa">Your +2 GPA</label>
-                <input id="c-gpa" name="gpa" type="number" step="0.01" min="0" max="4" inputmode="decimal" placeholder="Your +2 GPA, for example 3.45" value="{{ old('gpa') }}" class="h-13 bg-ink-soft px-4 text-sand placeholder:text-sand/75 focus:bg-forest-700 focus:outline-none">
+                <input id="c-gpa" name="gpa" type="number" step="0.01" min="0" max="4" inputmode="decimal" placeholder="Your +2 GPA, for example 3.45" value="{{ old('gpa') }}" class="h-13 w-full min-w-0 bg-ink-soft px-4 text-sand placeholder:text-sand/75 focus:bg-forest-700 focus:outline-none">
                 @if ($errors->any())<p class="text-small" role="alert">{{ $errors->first() }}</p>@endif
                 <button class="mt-2 h-14 bg-sand font-semibold text-ink transition hover:bg-slip active:scale-[0.98]">Send my inquiry</button>
             </div>

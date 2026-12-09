@@ -34,6 +34,16 @@ class SiteTest extends TestCase
         $this->get('/')->assertSee('Shanischare Multiple Campus')->assertSee($notice->title);
     }
 
+    public function test_programs_dropdown_lists_departments(): void
+    {
+        $home = $this->get('/');
+        foreach (['Social Studies', 'English', 'Nepali', 'Management'] as $dept) {
+            $home->assertSee("Department of {$dept}");
+        }
+        $this->get('/about/department-of-english')->assertOk()->assertSee('Departments');
+        $this->get('/about/right-to-information')->assertOk();
+    }
+
     public function test_scheduled_notice_stays_hidden(): void
     {
         Post::create(['type' => 'notice', 'title' => 'Future notice', 'published_at' => now()->addDay()]);

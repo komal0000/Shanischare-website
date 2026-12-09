@@ -40,7 +40,7 @@ $post = fn (string $type, array $extra) => [
 return [
     'resources' => [
         'notices' => ['label' => 'Notices', 'icon' => 'megaphone'] + $post('notice', [
-            'category' => ['type' => 'select', 'label' => 'Category', 'rules' => 'nullable|string', 'options' => ['General', 'Admission', 'Examination', 'Result', 'Scholarship', 'Routine', 'Holiday', 'Tender']],
+            'category' => ['type' => 'select', 'label' => 'Category', 'rules' => 'nullable|string', 'options' => ['General', 'Admission', 'Examination', 'Result', 'Scholarship', 'Routine', 'Holiday', 'Tender', 'Vacancy']],
             'is_popup' => ['type' => 'checkbox', 'label' => 'Show as popup on the home page'],
         ]),
         'news' => ['label' => 'News', 'icon' => 'newspaper'] + $post('news', []),
@@ -76,7 +76,7 @@ return [
             'order' => ['sort', 'asc'],
             'fields' => [
                 'title' => ['type' => 'text', 'label' => 'Title', 'rules' => 'required|string|max:255'],
-                'menu' => ['type' => 'select', 'label' => 'Show in menu', 'rules' => 'nullable|in:about,academics', 'options' => ['about' => 'About', 'academics' => 'Academics']],
+                'menu' => ['type' => 'select', 'label' => 'Show in menu', 'rules' => 'nullable|in:'.implode(',', array_keys(Page::MENUS)), 'options' => Page::MENUS],
                 'excerpt' => ['type' => 'textarea', 'label' => 'Short summary', 'rules' => 'nullable|string|max:500'],
                 'body' => ['type' => 'editor', 'label' => 'Content', 'rules' => 'nullable|string'],
                 'image' => $image,
@@ -124,7 +124,7 @@ return [
             'order' => ['published_at', 'desc'],
             'fields' => [
                 'title' => ['type' => 'text', 'label' => 'Title', 'rules' => 'required|string|max:255'],
-                'category' => ['type' => 'select', 'label' => 'Category', 'rules' => 'nullable|string', 'options' => ['Forms', 'Syllabus', 'Results', 'Reports', 'QAA / IQAC', 'Publications', 'Others']],
+                'category' => ['type' => 'select', 'label' => 'Category', 'rules' => 'nullable|string', 'options' => ['Forms', 'Syllabus', 'Old question papers', 'Notes', 'Results', 'Reports', 'QAA / IQAC', 'Publications', 'Others']],
                 'file' => ['label' => 'File', 'rules' => 'required|file|mimes:pdf,doc,docx,xls,xlsx,ppt,pptx,jpg,jpeg,png,webp,zip|max:20480'] + $file,
                 'published_at' => $published,
             ],
