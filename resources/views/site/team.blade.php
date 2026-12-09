@@ -3,7 +3,7 @@
         @if ($groups->count() > 1)
             <nav class="mt-8 flex flex-wrap gap-2" aria-label="Jump to group">
                 @foreach (App\Models\Person::GROUPS as $key => $label)
-                    @if ($groups->has($key))<a href="#{{ $key }}" class="rounded-full bg-white/10 px-4 py-2 text-sm font-semibold ring-1 ring-white/15 hover:bg-white/20">{{ $label }}</a>@endif
+                    @if ($groups->has($key))<a href="#{{ $key }}" class="inline-flex min-h-10 items-center rounded-full bg-white/10 px-4 text-sm font-semibold ring-1 ring-white/15 hover:bg-white/20">{{ $label }}</a>@endif
                 @endforeach
             </nav>
         @endif

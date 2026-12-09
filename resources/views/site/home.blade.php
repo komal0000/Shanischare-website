@@ -39,7 +39,7 @@
                     <p class="text-small" data-caption aria-live="polite">{{ $captions[0] ?? '' }}</p>
                     <div class="flex gap-2">
                         @foreach ($slides as $i => $slide)
-                            <button type="button" data-dot="{{ $i }}" aria-label="Show photo {{ $i + 1 }}" class="h-7 w-10 bg-sand/40 bg-clip-content py-3 transition-colors aria-[current=true]:bg-sand"></button>
+                            <button type="button" data-dot="{{ $i }}" aria-label="Show photo {{ $i + 1 }}" class="h-10 w-10 bg-sand/40 bg-clip-content py-[17px] transition-colors aria-[current=true]:bg-sand"></button>
                         @endforeach
                     </div>
                 </div>
@@ -52,7 +52,7 @@
         <div class="wrap">
             <div class="flex flex-wrap items-baseline justify-between gap-4" data-reveal>
                 <h2 id="notices-title" class="text-head leading-none font-medium">Notice board</h2>
-                <a href="{{ route('notices.index') }}" class="link-ink inline-block py-1.5 text-lead font-semibold">Every notice, newest first</a>
+                <a href="{{ route('notices.index') }}" class="link-ink inline-flex min-h-10 items-center text-lead font-semibold">Every notice, newest first</a>
             </div>
             <ol class="mt-10">
                 @foreach ($notices as $notice)
@@ -121,7 +121,7 @@
     <section class="wrap py-20 sm:py-28" aria-labelledby="programs-title">
         <div class="flex flex-wrap items-baseline justify-between gap-4" data-reveal>
             <h2 id="programs-title" class="text-head leading-none font-medium">Two degrees, taught at home</h2>
-            <a href="{{ route('programs.index') }}" class="link-ink inline-block py-1.5 text-lead font-semibold">Subjects, eligibility and fees</a>
+            <a href="{{ route('programs.index') }}" class="link-ink inline-flex min-h-10 items-center text-lead font-semibold">Subjects, eligibility and fees</a>
         </div>
         <div class="mt-12 grid gap-6 lg:grid-cols-2">
             @foreach ($programs as $program)
@@ -164,7 +164,7 @@
                             </div>
                             <div @class(['col-span-2', 'sm:col-span-1 sm:col-start-2' => $person->photo])>
                                 <p>{{ $excerpt($person->message, 60) }}</p>
-                                <a href="{{ route('message', $person) }}" class="link-ink mt-5 inline-block py-2 font-semibold">Read the full message</a>
+                                <a href="{{ route('message', $person) }}" class="link-ink mt-5 inline-flex min-h-10 items-center font-semibold">Read the full message</a>
                             </div>
                         </article>
                     @endforeach
@@ -180,7 +180,7 @@
                 <div data-reveal>
                     <h2 id="people-title" class="text-head leading-none font-medium">Who teaches you</h2>
                     <p class="mt-6">{{ $chief ? $chief->name.', '.$chief->designation.', leads' : 'The campus has' }} {{ $teachers }} teachers and {{ $staff }} staff.</p>
-                    <a href="{{ route('team') }}" class="link-ink mt-5 inline-block py-2 font-semibold">Every name and role</a>
+                    <a href="{{ route('team') }}" class="link-ink mt-5 inline-flex min-h-10 items-center font-semibold">Every name and role</a>
                 </div>
                 <ul class="grid grid-cols-4 sm:grid-cols-6 xl:grid-cols-8">
                     @foreach ($faces as $face)
@@ -201,7 +201,7 @@
                 <div class="bg-sand p-6 pb-20" data-reveal>
                     <h2 id="life-title" class="text-head leading-none font-medium">Campus life</h2>
                     <p class="mt-4 max-w-xs">Trainings, tours and service days, told by the people who were there.</p>
-                    <a href="{{ route('gallery') }}" class="link-ink mt-4 inline-block py-2 font-semibold">Open the photo gallery</a>
+                    <a href="{{ route('gallery') }}" class="link-ink mt-4 inline-flex min-h-10 items-center font-semibold">Open the photo gallery</a>
                 </div>
             </div>
             <div>

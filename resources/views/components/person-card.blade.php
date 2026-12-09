@@ -17,6 +17,6 @@
         </div>
     @endif
     @if ($person->message)
-        <a href="{{ route('message', $person) }}" class="mt-4 text-sm font-semibold text-forest-700 hover:underline">Read message</a>
+        <a href="{{ route('message', $person) }}" class="mt-4 inline-flex min-h-10 items-center text-sm font-semibold text-forest-700 hover:underline">Read message</a>
     @endif
 </div>

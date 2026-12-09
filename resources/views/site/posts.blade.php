@@ -4,9 +4,9 @@
     <div class="wrap py-12">
         @if ($categories)
             <nav class="mb-8 flex flex-wrap gap-2" aria-label="Filter by category">
-                <a href="{{ request()->url() }}" @class(['rounded-full px-4 py-2 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => ! $category, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category])>All</a>
+                <a href="{{ request()->url() }}" @class(['inline-flex min-h-10 items-center rounded-full px-4 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => ! $category, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category])>All</a>
                 @foreach ($categories as $c)
-                    <a href="?category={{ urlencode($c) }}" @class(['rounded-full px-4 py-2 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => $category === $c, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category !== $c])>{{ $c }}</a>
+                    <a href="?category={{ urlencode($c) }}" @class(['inline-flex min-h-10 items-center rounded-full px-4 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => $category === $c, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category !== $c])>{{ $c }}</a>
                 @endforeach
             </nav>
         @endif

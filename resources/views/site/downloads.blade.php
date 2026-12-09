@@ -2,9 +2,9 @@
     <x-page-header title="Downloads" subtitle="Forms, syllabus, results, reports and QAA documents." :crumbs="['Downloads' => route('downloads')]"/>
     <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6">
         <nav class="mb-8 flex flex-wrap gap-2" aria-label="Filter by category">
-            <a href="{{ route('downloads') }}" @class(['rounded-full px-4 py-2 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => ! $category, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category])>All</a>
+            <a href="{{ route('downloads') }}" @class(['inline-flex min-h-10 items-center rounded-full px-4 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => ! $category, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category])>All</a>
             @foreach ($categories as $c)
-                <a href="?category={{ urlencode($c) }}" @class(['rounded-full px-4 py-2 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => $category === $c, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category !== $c])>{{ $c }}</a>
+                <a href="?category={{ urlencode($c) }}" @class(['inline-flex min-h-10 items-center rounded-full px-4 text-sm font-semibold ring-1', 'bg-forest-800 text-white ring-forest-800' => $category === $c, 'bg-white ring-forest-900/10 hover:bg-forest-50' => $category !== $c])>{{ $c }}</a>
             @endforeach
         </nav>
         <div class="divide-y divide-forest-900/10 overflow-hidden rounded-3xl bg-white ring-1 ring-forest-900/10">

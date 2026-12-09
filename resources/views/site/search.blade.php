@@ -1,8 +1,8 @@
 <x-layouts.site title="Search">
     <x-page-header title="Search" :crumbs="['Search' => route('search')]">
         <form action="{{ route('search') }}" class="mt-8 flex max-w-2xl gap-2" role="search">
-            <input name="q" value="{{ $q }}" type="search" autofocus placeholder="Notices, programs, forms…" aria-label="Search" class="flex-1 rounded-full bg-white px-6 py-3.5 text-ink focus:ring-4 focus:ring-gold-500/40 focus:outline-none">
-            <button class="rounded-full bg-gold-500 px-6 py-3.5 font-semibold text-forest-950 hover:bg-gold-400">Search</button>
+            <input name="q" value="{{ $q }}" type="search" autofocus placeholder="Notices, programs, forms…" aria-label="Search" class="min-w-0 flex-1 rounded-full bg-white px-4 py-3.5 sm:px-6 text-ink focus:ring-4 focus:ring-gold-500/40 focus:outline-none">
+            <button class="shrink-0 rounded-full bg-gold-500 px-5 py-3.5 sm:px-6 font-semibold text-forest-950 hover:bg-gold-400">Search</button>
         </form>
     </x-page-header>
     <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">

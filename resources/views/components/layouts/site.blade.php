@@ -33,19 +33,20 @@
 
 <header class="sticky top-0 z-40 bg-sand">
     <div class="wrap flex items-center justify-between gap-3 py-3 sm:gap-6">
-        <a href="{{ route('home') }}" class="flex min-w-0 items-center gap-3">
+        <a href="{{ route('home') }}" class="flex min-w-0 items-center gap-2 sm:gap-3">
             @if ($logo)<img src="{{ $logo }}" alt="" width="48" height="48" class="size-11 shrink-0 sm:size-12">@endif
-            <span class="min-w-0 leading-tight">
-                <span class="block text-small font-semibold sm:text-body">{{ $name }}</span>
+            {{-- Screens under 320 px show only the logo; the name stays for screen readers --}}
+            <span @class(['min-w-0 leading-tight', 'max-[320px]:sr-only' => $logo])>
+                <span class="block text-small font-semibold break-words sm:text-body">{{ $name }}</span>
                 <span class="hidden text-small sm:block">{{ setting('site_name_np') }}</span>
-                @if (setting('affiliation'))<span class="hidden text-[0.7rem] font-semibold tracking-wide uppercase opacity-75 sm:block">{{ setting('affiliation') }}</span>@endif
+                @if (setting('affiliation'))<span class="hidden text-[0.7rem] font-semibold tracking-wide uppercase opacity-75 min-[480px]:block">{{ setting('affiliation') }}</span>@endif
             </span>
         </a>
         <nav class="hidden items-center gap-7 lg:flex" aria-label="Main">
             <a href="{{ route('notices.index') }}" @class(['link-ink', 'underline' => request()->routeIs('notices.*')])>Notices</a>
             {{-- Opens on hover and on keyboard focus, so it needs no JavaScript --}}
             <div class="group relative">
-                <a href="{{ route('programs.index') }}" aria-haspopup="true" @class(['link-ink inline-flex items-center gap-1', 'underline' => request()->routeIs('programs.*')])>Programs <span aria-hidden="true" class="text-small">▾</span></a>
+                <a href="{{ route('programs.index') }}" aria-haspopup="true" class="inline-flex items-center gap-1.5 no-underline"><span @class(['link-ink', 'underline' => request()->routeIs('programs.*')])>Programs</span><svg aria-hidden="true" viewBox="0 0 20 20" class="size-4 transition group-hover:rotate-180 group-focus-within:rotate-180"><path fill="none" stroke="currentColor" stroke-width="2" d="m5 8 5 5 5-5"/></svg></a>
                 <div class="invisible absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                     <div class="bg-slip p-5 shadow-lg">
                         <p class="font-semibold">Programs</p>
@@ -64,10 +65,10 @@
             <a href="{{ route('gallery') }}" @class(['link-ink', 'underline' => request()->routeIs('gallery', 'album')])>Gallery</a>
             <a href="{{ route('contact') }}" @class(['link-ink', 'underline' => request()->routeIs('contact')])>Contact</a>
         </nav>
-        <div class="flex items-center gap-2">
+        <div class="flex shrink-0 items-center gap-1 sm:gap-2">
             {{-- Everything else lives in one native disclosure, so it works without JavaScript --}}
             <details class="group">
-                <summary class="cursor-pointer list-none px-3 py-2 font-semibold [&::-webkit-details-marker]:hidden">Menu</summary>
+                <summary class="cursor-pointer list-none px-2 py-2 font-semibold sm:px-3 [&::-webkit-details-marker]:hidden">Menu</summary>
                 <div class="absolute inset-x-0 top-full hidden max-h-[80vh] overflow-y-auto bg-slip group-open:block">
                     <div class="wrap grid gap-8 py-8 sm:grid-cols-2 lg:grid-cols-4">
                         <div>
@@ -145,7 +146,7 @@
         </div>
         <nav aria-label="Footer">
             <h2 class="text-lead font-semibold">Quick links</h2>
-            <ul class="mt-5 [&_a]:inline-block [&_a]:py-2">
+            <ul class="mt-5 [&_a]:inline-flex [&_a]:min-h-10 [&_a]:items-center">
                 <li><a href="{{ route('page', 'introduction') }}" class="link-ink">About the campus</a></li>
                 <li><a href="{{ route('programs.index') }}" class="link-ink">Programs</a></li>
                 <li><a href="{{ route('notices.index') }}" class="link-ink">Notices</a></li>
@@ -157,7 +158,7 @@
         </nav>
         <div>
             <h2 class="text-lead font-semibold">Useful links</h2>
-            <ul class="mt-5 [&_a]:inline-block [&_a]:py-2">
+            <ul class="mt-5 [&_a]:inline-flex [&_a]:min-h-10 [&_a]:items-center">
                 @foreach (Setting::rows(setting('important_links')) as [$label, $url])
                     <li><a href="{{ $url ?? '#' }}" target="_blank" rel="noopener" class="link-ink">{{ $label }}</a></li>
                 @endforeach
@@ -165,7 +166,7 @@
         </div>
         <div>
             <h2 class="text-lead font-semibold">Contact us</h2>
-            <ul class="mt-5 [&_a]:inline-block [&_a]:py-2">
+            <ul class="mt-5 [&_a]:inline-flex [&_a]:min-h-10 [&_a]:items-center">
                 <li><a href="{{ route('contact') }}" class="link-ink">{{ setting('address') }}</a></li>
                 @foreach ($phones as $phone)<li><a href="{{ $tel($phone) }}" class="link-ink">{{ $phone }}</a></li>@endforeach
                 @if (setting('email'))<li><a href="mailto:{{ setting('email') }}" class="link-ink break-all">{{ setting('email') }}</a></li>@endif
@@ -176,7 +177,7 @@
     <div class="bg-black/20">
         <div class="wrap flex flex-wrap items-center justify-between gap-3 py-5 text-small">
             <p>© {{ now()->year }} {{ $name }}. All rights reserved.</p>
-            <a href="{{ route('admin.login') }}" class="link-ink inline-block py-2">Staff login</a>
+            <a href="{{ route('admin.login') }}" class="link-ink inline-flex min-h-10 items-center">Staff login</a>
         </div>
     </div>
 </footer>
