@@ -23,7 +23,9 @@ class SiteController extends Controller
 
     public function home()
     {
-        return view('site.home', $this->cached('home', fn () => [
+        $latestNotices = $this->cached('home.latest', fn () => Post::live('notice')->reorder('published_at', 'desc')->limit(3)->get());
+
+        return view('site.home', ['latestNotices' => $latestNotices] + $this->cached('home', fn () => [
             'notices' => Post::live('notice')->limit(5)->get(),
             'news' => Post::live('news')->whereNotNull('image')->limit(3)->get(),
             'programs' => Program::orderBy('sort')->get(),

@@ -6,6 +6,8 @@
         'pages' => App\Models\Page::whereNotNull('menu')->where('is_published', true)->orderBy('menu')->orderBy('sort')->get(['title', 'slug', 'menu']),
         'programs' => App\Models\Program::orderBy('sort')->get(['name', 'short_name', 'slug']),
     ]);
+    $departments = $nav['pages']->where('menu', 'departments');
+    $onDepartment = request()->routeIs('page') && $departments->contains('slug', request()->route('slug'));
     $name = setting('site_name', config('app.name'));
     $phones = array_values(array_filter(array_map('trim', [setting('phone'), ...explode(',', (string) setting('phone_2'))])));
     $logo = Content::url(setting('logo'));
@@ -42,26 +44,30 @@
                 @if (setting('affiliation'))<span class="hidden text-[0.7rem] font-semibold tracking-wide uppercase opacity-75 min-[480px]:block">{{ setting('affiliation') }}</span>@endif
             </span>
         </a>
-        <nav class="hidden items-center gap-7 lg:flex" aria-label="Main">
+        {{-- Hovering one dropdown hides the other, even when that one still has keyboard focus --}}
+        <nav class="hidden items-center gap-7 xl:flex [&:has(.group:hover)_.group:not(:hover)>div]:hidden" aria-label="Main">
+            <a href="{{ route('home') }}" @class(['link-ink', 'underline' => request()->routeIs('home')])>Home</a>
             <a href="{{ route('notices.index') }}" @class(['link-ink', 'underline' => request()->routeIs('notices.*')])>Notices</a>
             {{-- Opens on hover and on keyboard focus, so it needs no JavaScript --}}
             <div class="group relative">
                 <a href="{{ route('programs.index') }}" aria-haspopup="true" class="inline-flex items-center gap-1.5 no-underline"><span @class(['link-ink', 'underline' => request()->routeIs('programs.*')])>Programs</span><svg aria-hidden="true" viewBox="0 0 20 20" class="size-4 transition group-hover:rotate-180 group-focus-within:rotate-180"><path fill="none" stroke="currentColor" stroke-width="2" d="m5 8 5 5 5-5"/></svg></a>
                 <div class="invisible absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                    <div class="bg-slip p-5 shadow-lg">
-                        <p class="font-semibold">Programs</p>
-                        <ul class="mt-2 space-y-1.5">
-                            @foreach ($nav['programs'] as $p)<li><a class="link-ink" href="{{ route('programs.show', $p->slug) }}">{{ $p->name }} ({{ $p->short_name }})</a></li>@endforeach
-                            <li><a class="link-ink" href="{{ route('programs.index') }}">All programs</a></li>
-                        </ul>
-                        <p class="mt-5 font-semibold">Departments</p>
-                        <ul class="mt-2 space-y-1.5">
-                            @foreach ($nav['pages']->where('menu', 'departments') as $p)<li><a class="link-ink" href="{{ route('page', $p->slug) }}">{{ $p->title }}</a></li>@endforeach
+                    <ul class="space-y-1.5 bg-slip p-5 shadow-lg">
+                        @foreach ($nav['programs'] as $p)<li><a class="link-ink" href="{{ route('programs.show', $p->slug) }}">{{ $p->name }} ({{ $p->short_name }})</a></li>@endforeach
+                    </ul>
+                </div>
+            </div>
+            @if ($departments->isNotEmpty())
+                <div class="group relative">
+                    <button type="button" aria-haspopup="true" class="inline-flex cursor-pointer items-center gap-1.5"><span @class(['link-ink', 'underline' => $onDepartment])>Departments</span><svg aria-hidden="true" viewBox="0 0 20 20" class="size-4 transition group-hover:rotate-180 group-focus-within:rotate-180"><path fill="none" stroke="currentColor" stroke-width="2" d="m5 8 5 5 5-5"/></svg></button>
+                    <div class="invisible absolute left-1/2 top-full z-50 w-72 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                        <ul class="space-y-1.5 bg-slip p-5 shadow-lg">
+                            @foreach ($departments as $p)<li><a class="link-ink" href="{{ route('page', $p->slug) }}">{{ $p->title }}</a></li>@endforeach
                         </ul>
                     </div>
                 </div>
-            </div>
-            <a href="{{ route('page', 'introduction') }}" @class(['link-ink', 'underline' => request()->routeIs('page')])>About</a>
+            @endif
+            <a href="{{ route('page', 'introduction') }}" @class(['link-ink', 'underline' => request()->routeIs('page') && ! $onDepartment])>About</a>
             <a href="{{ route('gallery') }}" @class(['link-ink', 'underline' => request()->routeIs('gallery', 'album')])>Gallery</a>
             <a href="{{ route('contact') }}" @class(['link-ink', 'underline' => request()->routeIs('contact')])>Contact</a>
         </nav>
@@ -71,6 +77,7 @@
                 <summary class="cursor-pointer list-none px-2 py-2 font-semibold sm:px-3 [&::-webkit-details-marker]:hidden">Menu</summary>
                 <div class="absolute inset-x-0 top-full hidden max-h-[80vh] overflow-y-auto bg-slip group-open:block">
                     <div class="wrap grid gap-8 py-8 sm:grid-cols-2 lg:grid-cols-4">
+                        <a class="link-ink justify-self-start font-semibold sm:col-span-full xl:hidden" href="{{ route('home') }}">Home</a>
                         <div>
                             <p class="font-semibold">About</p>
                             <ul class="mt-3 space-y-2">
@@ -89,7 +96,7 @@
                         <div>
                             <p class="font-semibold">Departments</p>
                             <ul class="mt-3 space-y-2">
-                                @foreach ($nav['pages']->where('menu', 'departments') as $p)<li><a class="link-ink" href="{{ route('page', $p->slug) }}">{{ $p->title }}</a></li>@endforeach
+                                @foreach ($departments as $p)<li><a class="link-ink" href="{{ route('page', $p->slug) }}">{{ $p->title }}</a></li>@endforeach
                             </ul>
                         </div>
                         <div>

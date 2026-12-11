@@ -14,8 +14,24 @@
     $excerpt = fn ($html, $words) => Str::words(trim(preg_replace('/\s+/', ' ', strip_tags(str_replace(['</p>', '<br>'], ' ', (string) $html)))), $words);
 @endphp
 <x-layouts.site>
+    {{-- Latest notices: the list is printed twice so the loop has no gap; the copy is hidden from screen readers --}}
+    @if ($latestNotices->isNotEmpty())
+        <section class="flex h-12 bg-ink text-sand" aria-labelledby="latest-title">
+            <h2 id="latest-title" class="flex shrink-0 items-center bg-forest-950 px-5 text-small font-semibold sm:px-8">Latest notices</h2>
+            <div class="marquee">
+                @foreach ([false, true] as $copy)
+                    <ul class="marquee-list" @if ($copy) aria-hidden="true" inert @endif>
+                        @foreach ($latestNotices as $notice)
+                            <li><a href="{{ $notice->link() }}" class="link-ink inline-flex items-baseline gap-3 whitespace-nowrap"><span class="font-semibold">{{ $notice->title }}</span><span class="text-small tabular-nums opacity-80">{{ bs_date($notice->published_at, 'd F Y') }}</span></a></li>
+                        @endforeach
+                    </ul>
+                @endforeach
+            </div>
+        </section>
+    @endif
+
     {{-- Hero: campus photos that fade into each other, with the headline on top --}}
-    <section class="relative h-[calc(100svh-4.5rem)] min-h-[34rem] overflow-clip bg-ink text-sand" data-slider aria-label="Campus photos">
+    <section @class(['relative min-h-[34rem] overflow-clip bg-ink text-sand', $latestNotices->isEmpty() ? 'h-[calc(100svh-4.5rem)]' : 'h-[calc(100svh-7.5rem)]']) data-slider aria-label="Campus photos">
         @foreach ($slides as $i => $slide)
             <figure data-slide @class(['absolute inset-0 transition-opacity duration-1000', 'opacity-0' => $i > 0])>
                 <img src="{{ Content::url($slide) }}" alt="{{ $captions[$i] ?? '' }}" class="drift size-full object-cover" @if ($i) loading="lazy" @else fetchpriority="high" @endif>

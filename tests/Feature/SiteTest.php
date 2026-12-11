@@ -34,14 +34,26 @@ class SiteTest extends TestCase
         $this->get('/')->assertSee('Shanischare Multiple Campus')->assertSee($notice->title);
     }
 
-    public function test_programs_dropdown_lists_departments(): void
+    public function test_navbar_has_home_and_departments(): void
     {
-        $home = $this->get('/');
+        $home = $this->get('/')->assertSeeInOrder(['Home</a>', 'Programs</span>', 'Departments</span>'], false)->assertDontSee('All programs');
         foreach (['Social Studies', 'English', 'Nepali', 'Management'] as $dept) {
             $home->assertSee("Department of {$dept}");
         }
         $this->get('/about/department-of-english')->assertOk()->assertSee('Departments');
         $this->get('/about/right-to-information')->assertOk();
+    }
+
+    public function test_marquee_shows_the_three_newest_notices(): void
+    {
+        Post::where('type', 'notice')->delete();
+        foreach (['Fourth', 'Third', 'Second', 'First'] as $i => $title) {
+            Post::create(['type' => 'notice', 'title' => "{$title} notice", 'published_at' => now()->subDays(4 - $i), 'is_pinned' => $title === 'Fourth']);
+        }
+        Post::create(['type' => 'notice', 'title' => 'Future notice', 'published_at' => now()->addDay()]);
+
+        $latest = $this->get('/')->assertSee('Latest notices')->viewData('latestNotices');
+        $this->assertSame(['First notice', 'Second notice', 'Third notice'], $latest->pluck('title')->all());
     }
 
     public function test_scheduled_notice_stays_hidden(): void
