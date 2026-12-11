@@ -19,12 +19,15 @@ use Illuminate\Support\Facades\Storage;
  * website (shanischaremultiplecampus.edu.np, read from the Internet Archive in Dec 2026,
  * because the site was down). History and programs come from Edusanjal and CollegeNP.
  * The campus office must check everything before launch.
+ *
+ * Safe to run again and again: every record is created only when it is missing, so
+ * rows already in the database (and any edits made in the admin panel) are left alone.
  */
 class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        User::updateOrCreate(
+        User::firstOrCreate(
             ['email' => env('ADMIN_EMAIL', 'admin@example.com')],
             ['name' => 'Campus Admin', 'password' => env('ADMIN_PASSWORD') ?: throw new \RuntimeException('Set ADMIN_PASSWORD in .env first.')],
         );
@@ -85,7 +88,7 @@ class DatabaseSeeder extends Seeder
             ]),
         ];
         foreach ($settings as $key => $value) {
-            Setting::updateOrCreate(['key' => $key], ['value' => $value]);
+            Setting::firstOrCreate(['key' => $key], ['value' => $value]);
         }
 
         $this->pages();
@@ -139,13 +142,13 @@ class DatabaseSeeder extends Seeder
             ['transparency', 'Policies and Rules', 'Campus rules, code of conduct and anti-ragging policy.', '<p>Every student, teacher and staff member must follow the campus rules and code of conduct. Ragging and harassment are not allowed on campus.</p><p>The full policies are at the campus office and in <a href="/downloads?category=Reports">Downloads</a>. To report ragging or harassment, use the <a href="/contact#inquiry">contact form</a> or tell the campus office.</p>'],
         ];
         foreach ($pages as $i => [$menu, $title, $excerpt, $body]) {
-            Page::updateOrCreate(['title' => $title], compact('menu', 'excerpt', 'body') + ['sort' => $i + 1]);
+            Page::firstOrCreate(['title' => $title], compact('menu', 'excerpt', 'body') + ['sort' => $i + 1]);
         }
     }
 
     private function programs(): void
     {
-        Program::updateOrCreate(['short_name' => 'BBS'], [
+        Program::firstOrCreate(['short_name' => 'BBS'], [
             'name' => 'Bachelor of Business Studies',
             'faculty' => 'Faculty of Management, TU',
             'duration' => '4 years, yearly system',
@@ -155,7 +158,7 @@ class DatabaseSeeder extends Seeder
             'subjects' => "Accounting\nFinance\nMarketing\nBusiness Statistics\nEconomics\nManagement",
             'body' => '<p>The Bachelor of Business Studies (BBS) is a four-year, full-time program of the Faculty of Management, Tribhuvan University. It runs in the yearly system, with internal assessment and a final TU examination each year.</p><h3>After BBS</h3><p>Graduates work in banks, cooperatives, offices and schools, run their own businesses, sit for Lok Sewa exams, or study further for an MBS or MBA.</p>',
         ]);
-        Program::updateOrCreate(['short_name' => 'B.Ed.'], [
+        Program::firstOrCreate(['short_name' => 'B.Ed.'], [
             'name' => 'Bachelor of Education',
             'faculty' => 'Faculty of Education, TU',
             'duration' => '4 years, yearly system',
@@ -201,7 +204,7 @@ class DatabaseSeeder extends Seeder
         $people[] = ['Chandra Bahadur Tamang', 'Bus Driver', 'non_teaching', 'team-112791083066cacd7964673.jpeg'];
 
         foreach ($people as $i => [$name, $designation, $group, $photo]) {
-            Person::updateOrCreate(['name' => $name], [
+            Person::firstOrCreate(['name' => $name], [
                 'designation' => $designation,
                 'group' => $group,
                 'photo' => $this->image($photo, 'people'),
@@ -241,10 +244,20 @@ class DatabaseSeeder extends Seeder
         foreach ($notices as $i => $notice) {
             [$date, $title, $category] = $notice;
             $scan = isset($notice[3]) ? $this->image("notice-{$notice[3]}.jpg", 'posts') : null;
-            Post::firstOrCreate(
-                ['type' => 'notice', 'title' => $title, 'published_at' => $this->bs($date)->addMinutes($i)],
-                ['category' => $category, 'attachment' => $scan],
-            );
+            $publishedAt = $this->bs($date);
+            $alreadySeeded = Post::where('type', 'notice')
+                ->where('title', $title)
+                ->whereDate('published_at', $publishedAt->toDateString())
+                ->exists();
+            if (! $alreadySeeded) {
+                Post::create([
+                    'type' => 'notice',
+                    'title' => $title,
+                    'published_at' => $publishedAt->addMinutes($i),
+                    'category' => $category,
+                    'attachment' => $scan,
+                ]);
+            }
         }
     }
 
